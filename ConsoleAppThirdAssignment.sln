@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignment", "ConsoleAppThirdAssignment\ConsoleAppThirdAssignment.csproj", "{CFFEF594-4B73-4679-A220-17E7F9DA0A75}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentSecondAnswer", "ConsoleAppThirdAssignmentSecondAnswer\ConsoleAppThirdAssignmentSecondAnswer.csproj", "{0CEE068C-92DF-4C80-8D4A-DBBEE2476AB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentThirdAnswer", "ConsoleAppThirdAssignmentFourthAnswer\ConsoleAppThirdAssignmentThirdAnswer.csproj", "{CACAC6C9-CC9F-447C-8067-3A4B59244E97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentFourthAnswers", "ConsoleAppThirdAssignmentFourthAnswers\ConsoleAppThirdAssignmentFourthAnswers.csproj", "{EFF9FB8C-575D-4E52-A4E8-DA5D41870169}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdFifthAnswer", "ConsoleAppThirdFifthAnswer\ConsoleAppThirdFifthAnswer.csproj", "{A811CA78-1BB4-4CCD-AD6F-94B0172BBD7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentSixthAnswer", "ConsoleAppThirdAssignmentSixthAnswer\ConsoleAppThirdAssignmentSixthAnswer.csproj", "{59DAD15A-EB25-4093-9B6F-8F56B6216B34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentSeventhAnswer", "ConsoleAppThirdAssignmentSeventhAnswer\ConsoleAppThirdAssignmentSeventhAnswer.csproj", "{A98DFB8E-51E7-49CA-B5D1-6AADFD3243A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentEigthAnswer", "ConsoleAppThirdAssignmentEigthAnswer\ConsoleAppThirdAssignmentEigthAnswer.csproj", "{1B2069FF-FD84-40AD-ABFC-09E43864929D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentNinthAnswer", "ConsoleAppThirdAssignmentNinthAnswer\ConsoleAppThirdAssignmentNinthAnswer.csproj", "{75E3391C-3DE6-4B97-979E-624BD067D022}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppThirdAssignmentTenthAnswer", "ConsoleAppThirdAssignmentTenthAnswer\ConsoleAppThirdAssignmentTenthAnswer.csproj", "{6CBBA63D-39CF-433C-A600-FD8ED7656413}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CFFEF594-4B73-4679-A220-17E7F9DA0A75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFFEF594-4B73-4679-A220-17E7F9DA0A75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFFEF594-4B73-4679-A220-17E7F9DA0A75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFFEF594-4B73-4679-A220-17E7F9DA0A75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CEE068C-92DF-4C80-8D4A-DBBEE2476AB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CEE068C-92DF-4C80-8D4A-DBBEE2476AB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CEE068C-92DF-4C80-8D4A-DBBEE2476AB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CEE068C-92DF-4C80-8D4A-DBBEE2476AB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CACAC6C9-CC9F-447C-8067-3A4B59244E97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CACAC6C9-CC9F-447C-8067-3A4B59244E97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CACAC6C9-CC9F-447C-8067-3A4B59244E97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CACAC6C9-CC9F-447C-8067-3A4B59244E97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EFF9FB8C-575D-4E52-A4E8-DA5D41870169}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFF9FB8C-575D-4E52-A4E8-DA5D41870169}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFF9FB8C-575D-4E52-A4E8-DA5D41870169}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFF9FB8C-575D-4E52-A4E8-DA5D41870169}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A811CA78-1BB4-4CCD-AD6F-94B0172BBD7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A811CA78-1BB4-4CCD-AD6F-94B0172BBD7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A811CA78-1BB4-4CCD-AD6F-94B0172BBD7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A811CA78-1BB4-4CCD-AD6F-94B0172BBD7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59DAD15A-EB25-4093-9B6F-8F56B6216B34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59DAD15A-EB25-4093-9B6F-8F56B6216B34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59DAD15A-EB25-4093-9B6F-8F56B6216B34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59DAD15A-EB25-4093-9B6F-8F56B6216B34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A98DFB8E-51E7-49CA-B5D1-6AADFD3243A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A98DFB8E-51E7-49CA-B5D1-6AADFD3243A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A98DFB8E-51E7-49CA-B5D1-6AADFD3243A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A98DFB8E-51E7-49CA-B5D1-6AADFD3243A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B2069FF-FD84-40AD-ABFC-09E43864929D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B2069FF-FD84-40AD-ABFC-09E43864929D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B2069FF-FD84-40AD-ABFC-09E43864929D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B2069FF-FD84-40AD-ABFC-09E43864929D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75E3391C-3DE6-4B97-979E-624BD067D022}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75E3391C-3DE6-4B97-979E-624BD067D022}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75E3391C-3DE6-4B97-979E-624BD067D022}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75E3391C-3DE6-4B97-979E-624BD067D022}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CBBA63D-39CF-433C-A600-FD8ED7656413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CBBA63D-39CF-433C-A600-FD8ED7656413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CBBA63D-39CF-433C-A600-FD8ED7656413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CBBA63D-39CF-433C-A600-FD8ED7656413}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DDA60A12-40DB-4CA3-BDF0-1A9297058221}
+	EndGlobalSection
+EndGlobal
